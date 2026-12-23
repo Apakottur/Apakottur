@@ -10,6 +10,7 @@ Passionate about open source, developer tools, scalable systems and process opti
 |---------|--------------|-------|-----------|
 | [unref] | Python dead code finder | ![stars][unref-stars] | ![downloads][unref-dl] |
 | [unref-pre-commit] | pre-commit and prek hook for unref | ![stars][unref-pre-commit-stars] | — |
+| [unref-vscode] | VS Code extension for unref | ![stars][unref-vscode-stars] | — |
 | [shpyx] | Run shell commands in Python | ![stars][shpyx-stars] | ![downloads][shpyx-dl] |
 | [pgmig] | Generate migrations between Postgres databases | ![stars][pgmig-stars] | ![downloads][pgmig-dl] |
 
@@ -39,6 +40,8 @@ Best way to contact me is on LinkedIn.
 [unref-dl]: https://img.shields.io/pypi/dm/unref
 [unref-pre-commit]: https://github.com/Apakottur/unref-pre-commit
 [unref-pre-commit-stars]: https://img.shields.io/github/stars/Apakottur/unref-pre-commit?style=social
+[unref-vscode]: https://github.com/Apakottur/unref-vscode
+[unref-vscode-stars]: https://img.shields.io/github/stars/Apakottur/unref-vscode?style=social
 [strawberry]: https://github.com/strawberry-graphql/strawberry/pulls?q=author%3AApakottur
 [PyGithub]: https://github.com/PyGithub/PyGithub/pulls?q=author%3AApakottur
 [pytest_httpx]: https://github.com/Colin-b/pytest_httpx/pulls?q=author%3AApakottur
