@@ -16,7 +16,7 @@ Passionate about open source, developer tools, scalable systems and process opti
 
 ### Projects I've contributed to
 
-[strawberry] · [PyGithub] · [pytest_httpx] · [moto] · [typeguard] · [wait-on-check-action] · [mypy] · [SQLAlchemy]
+[strawberry] · [PyGithub] · [pytest_httpx] · [moto] · [typeguard] · [wait-on-check-action] · [mypy] · [SQLAlchemy] · [sqlfluff]
 
 ### Talks
 
@@ -50,5 +50,6 @@ Best way to contact me is on LinkedIn.
 [wait-on-check-action]: https://github.com/lewagon/wait-on-check-action/pulls?q=author%3AApakottur
 [mypy]: https://github.com/python/mypy/pulls?q=author%3AApakottur
 [SQLAlchemy]: https://github.com/sqlalchemy/sqlalchemy/pulls?q=author%3AApakottur
+[sqlfluff]: https://github.com/sqlfluff/sqlfluff/pulls?q=author%3AApakottur
 [talk-pycon-it]: https://www.youtube.com/watch?v=VYlk1echRsM
 [LinkedIn]: https://www.linkedin.com/in/yossi-rozantsev/
